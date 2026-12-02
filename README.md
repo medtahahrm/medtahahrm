@@ -1,5 +1,5 @@
-# 💫 About Me:
-Computer and software Science ENGINEER 👨‍💻💻🌐
+#  About Me:
+Computer and software Science ENGINEER 
 
 
 ## 🌐 Socials:
